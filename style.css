@@ -63,7 +63,7 @@ nav a {
     overflow: hidden;
     background:
         linear-gradient(90deg, rgba(67, 23, 37, 0.9), rgba(67, 23, 37, 0.48)),
-        url("../images clarice e autores/clarice.avif") center / cover no-repeat,
+        url("images/clarice.avif") center / cover no-repeat,
         var(--wine);
     color: #fffaf0;
 }
